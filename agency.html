@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Кабинет агентства — [НАЗВАНИЕ]</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&family=Unbounded:wght@600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<div class="demo-note">Демо-версия кабинета агентства · все данные — примеры</div>
+<div class="dash">
+  <aside class="side">
+    <a class="logo" href="index.html">[НАЗВАНИЕ]<span>.</span></a>
+    <nav>
+      <a href="#">Обзор</a>
+      <a href="#">Мои вакансии</a>
+      <a class="on" href="#">Отклики<span class="badge">4</span></a>
+      <a href="#">База кандидатов</a>
+      <a href="#">Продвижение</a>
+      <a href="#plans">Тариф и оплата</a>
+      <a href="#">Профиль агентства</a>
+    </nav>
+    <div class="plan">Тариф <b style="color:#161814">Pro</b><br>Продление 02.01.2027</div>
+  </aside>
+
+  <main class="main">
+    <div style="display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between;align-items:center">
+      <div>
+        <h1>Отклики</h1>
+        <span class="pill" style="font-size:13px;padding:6px 12px">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>
+          Разрешение MPSV проверено · č. j. [НОМЕР] · сегодня 06:00</span>
+      </div>
+      <a class="btn" href="#" style="min-height:50px">+ Новая вакансия</a>
+    </div>
+
+    <div class="kpis">
+      <div class="kpi"><small>Активные вакансии</small><div>12</div><p>из [N] по тарифу</p></div>
+      <div class="kpi"><small>Отклики за 7 дней</small><div>48</div><p>просмотров вакансий: 2 140</p></div>
+      <div class="kpi"><small>Открыто контактов</small><div>21</div><p>в этом месяце</p></div>
+      <div class="kpi"><small>ТОП-места</small><div>2 / 3</div><p>осталось в этом месяце</p></div>
+    </div>
+
+    <section class="panel">
+      <div class="panel-head"><h2>Новые отклики</h2><span>Контакт открывается за 100 Kč · в тарифе Pro осталось 12 бесплатных</span></div>
+      <div class="scroll">
+        <table>
+          <thead><tr><th>Кандидат</th><th>Вакансия</th><th>Документы</th><th>Местонахождение</th><th>Дата выхода</th><th>Контакт</th></tr></thead>
+          <tbody>
+            <tr><td><div class="who"><span class="av">ПП</span><div><b>Петро П.</b><small>34 года · склад 2 года</small></div></div></td><td>Работник склада · Kladno</td><td>Временная защита</td><td>Praha</td><td>С понедельника</td><td><span class="lock"><i>+420 ••• ••• •••</i><button class="open-btn" type="button">Открыть · 100 Kč</button></span></td></tr>
+            <tr><td><div class="who"><span class="av">ОК</span><div><b>Олена К.</b><small>29 лет · упаковка</small></div></div></td><td>Упаковщик · Kolín</td><td>Временная защита</td><td>Kolín</td><td>Сразу</td><td><span class="phone-ok">+420 [номер]</span></td></tr>
+            <tr><td><div class="who"><span class="av">АМ</span><div><b>Андрій М.</b><small>41 год · сварщик MIG/MAG</small></div></div></td><td>Сварщик · Rakovník</td><td>Zaměstnanecká karta</td><td>Plzeň</td><td>Через 2 недели</td><td><span class="lock"><i>+420 ••• ••• •••</i><button class="open-btn" type="button">Открыть · 100 Kč</button></span></td></tr>
+            <tr><td><div class="who"><span class="av">ІС</span><div><b>Ігор С.</b><small>25 лет · погрузчик</small></div></div></td><td>Работник склада · Kladno</td><td>Временная защита</td><td>Украина</td><td>Через месяц</td><td><span class="lock"><i>+420 ••• ••• •••</i><button class="open-btn" type="button">Открыть · 100 Kč</button></span></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="plans">
+      <h2 style="font-size:18px;margin:0 0 14px">Тарифы</h2>
+      <div class="plans">
+        <div class="planc"><span style="font:700 16px Unbounded">Start</span><div><b>5 000 Kč</b> <span style="color:#5B5D56">/ мес</span></div><ul><li>Отметка «Разрешение MPSV проверено»</li><li>До [N] активных вакансий</li><li>Контакты по 100 Kč</li></ul></div>
+        <div class="planc cur"><span style="font:700 16px Unbounded">Pro <span class="badge" style="font:700 12px Onest">Ваш тариф</span></span><div><b>[ЦЕНА]</b> <span style="color:#5B5D56">/ мес</span></div><ul><li>Всё из Start</li><li>[N] бесплатных контактов</li><li>3 ТОП-вакансии в месяц</li><li>Страница агентства</li></ul></div>
+        <div class="planc biz"><span style="font:700 16px Unbounded">Business</span><div><b>[ЦЕНА]</b> <span style="color:#5B5D56">/ мес</span></div><ul><li>Всё из Pro</li><li>Доступ к базе кандидатов</li><li>Рассылки подписчикам</li><li>Аналитика заработной платы по регионам</li></ul></div>
+      </div>
+      <div class="extras" style="margin-top:14px">
+        <span>Поднять вакансию · [ЦЕНА]</span><span>Отметка «Срочно» · [ЦЕНА]</span><span style="outline:2px solid #C9B07A">ТОП на 7 дней · [ЦЕНА]</span><span>Рассылка подписчикам региона · [ЦЕНА]</span>
+      </div>
+    </section>
+  </main>
+</div>
+<script src="assets/app.js"></script>
+</body>
+</html>
