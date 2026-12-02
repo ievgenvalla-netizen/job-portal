@@ -183,3 +183,15 @@ td{padding:14px 12px;border-top:1px solid #EEEDE7}
 .price-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px}
 .cand-row{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr auto;gap:12px;align-items:center;padding:14px 0;border-top:1px solid #EEEDE7;font-size:14px;min-width:760px}
 .verify svg{flex:0 0 auto}
+
+/* menu above page content + two colored groups */
+.page>.top,.top{z-index:40}
+.menu{gap:8px;padding:8px;width:290px}
+.mgroup{display:flex;flex-direction:column;border-radius:14px;padding:6px}
+.mgroup small{display:flex;align-items:center;gap:8px;padding:8px 10px 6px;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.06em}
+.mgroup small::before{content:"";width:8px;height:8px;border-radius:50%}
+.mgroup a{padding:11px 10px;border-radius:10px;font-weight:500}
+.mgroup.cand{background:#FFF1E8}.mgroup.cand small{color:var(--orange-d)}.mgroup.cand small::before{background:var(--orange)}
+.mgroup.cand a:hover{background:#FFE2CF;color:var(--ink)}
+.mgroup.ag{background:#E8F5EE}.mgroup.ag small{color:var(--green)}.mgroup.ag small::before{background:var(--green-b)}
+.mgroup.ag a:hover{background:#D3EEDF;color:var(--ink)}

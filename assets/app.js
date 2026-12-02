@@ -8,14 +8,15 @@
       '<button class="lang" type="button" aria-label="Язык">RU</button>' +
       '<button class="burger" type="button" aria-label="Меню">' + CHEV + '</button>' +
       '<nav class="menu">' +
+      '<div class="mgroup cand"><small>Ищу работу</small>' +
       '<a href="vacancies.html">Вакансии</a>' +
       '<a href="agencies.html">Проверенные агентства</a>' +
       '<a href="login.html">Войти / Регистрация</a>' +
-      '<a href="candidate.html">Мой кабинет</a>' +
-      '<hr><small>Для агентств</small>' +
+      '<a href="candidate.html">Мой кабинет</a></div>' +
+      '<div class="mgroup ag"><small>Для агентств</small>' +
       '<a href="agency-register.html">Зарегистрировать агентство</a>' +
       '<a href="agency.html">Кабинет агентства</a>' +
-      '<a href="pricing.html">Тарифы и условия</a>' +
+      '<a href="pricing.html">Тарифы и условия</a></div>' +
       '</nav></div>';
   }
   var footer = document.querySelector('[data-footer]');
