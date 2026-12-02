@@ -69,7 +69,7 @@ button{font-family:inherit}
 .results-head h1{font-size:clamp(24px,3vw,34px);margin:0}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px;padding-bottom:56px}
 .card{background:#fff;border-radius:24px;padding:22px;display:flex;flex-direction:column;gap:12px;border:2px solid transparent}
-.card.top{border-color:var(--gold);animation:shine 3.2s ease-in-out infinite;background:linear-gradient(#FFFDF7,#fff)}
+.card.is-top{border-color:var(--gold);animation:shine 3.2s ease-in-out infinite;background:linear-gradient(#FFFDF7,#fff)}
 @keyframes shine{50%{border-color:#F3E2B6;box-shadow:0 0 0 6px rgba(232,211,162,.25)}}
 .card .meta{display:flex;justify-content:space-between;align-items:center;font-size:13px;color:var(--muted)}
 .tag{border-radius:8px;padding:4px 9px;font:800 11px Unbounded,sans-serif;letter-spacing:.08em}
@@ -208,3 +208,57 @@ td{padding:14px 12px;border-top:1px solid #EEEDE7}
 .code{display:flex;gap:8px;justify-content:center}.code input{width:48px;height:56px;text-align:center;font:700 22px Onest,sans-serif;border:1px solid var(--line);border-radius:12px}
 [hidden]{display:none!important}
 .open-btn,.lock i{white-space:nowrap}
+
+/* ---- audit: calmer type on inner pages (Unbounded only for logo + main hero) ---- */
+.h1,.card h3,.box h2,.main h1,.results-head h1,.panel-head h2,.planc span[style*="Unbounded"],.sheet h2,.legal h2{font-family:Onest,system-ui,sans-serif!important;font-weight:700;letter-spacing:-0.02em}
+.h1{font-size:clamp(28px,3.2vw,40px)}
+.pay b,.kpi div,.planc b,.agcard .logo-sq{font-family:Onest,system-ui,sans-serif!important;font-weight:800;letter-spacing:-0.02em}
+.tag{font-family:Onest,system-ui,sans-serif;font-size:11px;font-weight:800}
+.card h3{font-size:21px}
+.card .meta{min-height:24px}
+
+/* ---- custom dropdown ---- */
+.dd{position:relative;flex:1 1 170px}
+.dd select{position:absolute;opacity:0;pointer-events:none;width:1px;height:1px}
+.dd-btn{width:100%;display:flex;align-items:center;justify-content:space-between;gap:10px;background:#F4F3EF;border:2px solid transparent;border-radius:16px;padding:10px 14px 10px 16px;min-height:62px;cursor:pointer;text-align:left;font-family:Onest,system-ui,sans-serif;color:var(--ink)}
+.bar .dd-btn,.dd.light .dd-btn{background:#fff}
+.dd-btn:hover{border-color:#E4E2DA}
+.dd.open .dd-btn{border-color:var(--orange);background:#fff}
+.dd-btn .l{display:flex;flex-direction:column;gap:2px;min-width:0}
+.dd-btn .k{font-size:12px;color:var(--muted);font-weight:600}
+.dd-btn .v{font-size:16px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.dd-btn svg{flex:0 0 18px;transition:transform .2s}
+.dd.open .dd-btn svg{transform:rotate(180deg)}
+.dd-list{position:absolute;left:0;right:0;top:calc(100% + 6px);z-index:60;background:#fff;border-radius:16px;padding:6px;box-shadow:0 24px 50px -18px rgba(22,24,20,.35),0 0 0 1px #ECEBE5;max-height:300px;overflow:auto;display:none;min-width:220px}
+.dd.open .dd-list{display:block;animation:ddin .16s ease-out}
+@keyframes ddin{from{opacity:0;transform:translateY(-4px)}}
+.dd-opt{display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%;background:none;border:0;border-radius:10px;padding:12px 12px;font:500 15px Onest,system-ui,sans-serif;color:var(--ink);cursor:pointer;text-align:left}
+.dd-opt:hover,.dd-opt:focus-visible{background:#FFF1E8;outline:none}
+.dd-opt[aria-selected="true"]{font-weight:700;color:var(--orange-d)}
+.dd-opt[aria-selected="true"]::after{content:"";width:16px;height:16px;flex:0 0 16px;background:var(--orange);-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E") center/contain no-repeat}
+.form .dd-btn{min-height:50px;background:#fff;border:1px solid var(--line);border-radius:12px}
+.form .dd-btn .k{display:none}
+.form .dd{flex:none}
+
+/* ---- reviews ---- */
+.rating{display:flex;align-items:center;gap:14px}
+.rating b{font:800 40px Onest,system-ui,sans-serif;letter-spacing:-0.02em}
+.stars{color:#E8A317;font-size:18px;letter-spacing:2px}
+.review{border-top:1px solid #EEEDE7;padding:16px 0}
+.review:first-of-type{border-top:0}
+.review .who2{display:flex;justify-content:space-between;gap:10px;font-size:14px;color:var(--muted);margin-bottom:6px}
+.review p{margin:0;line-height:1.55;color:#3A3A34}
+.sample{display:inline-block;background:#FFF6E0;color:#6B5A2E;border-radius:6px;padding:2px 8px;font-size:12px;font-weight:600}
+
+/* ---- language switcher ---- */
+.langdd{position:relative}
+.langdd .lang{display:flex;align-items:center;gap:6px}
+.langlist{position:absolute;right:0;top:52px;background:#fff;border-radius:14px;padding:6px;box-shadow:0 24px 50px -18px rgba(22,24,20,.35),0 0 0 1px #ECEBE5;display:none;min-width:170px;z-index:70}
+.langdd.open .langlist{display:block}
+.langlist button{display:flex;justify-content:space-between;width:100%;background:none;border:0;border-radius:10px;padding:11px 12px;font:500 15px Onest,system-ui,sans-serif;color:var(--ink);cursor:pointer}
+.langlist button:hover{background:#FFF1E8}
+.langlist button[aria-current="true"]{font-weight:700;color:var(--orange-d)}
+.langlist small{color:var(--muted);font-weight:600}
+.auth-card .dd{margin-bottom:14px}
+.auth-card .dd-btn,.sheet .dd-btn{min-height:50px;background:#fff;border:1px solid #DDDBD3;border-radius:12px}
+.auth-card .dd-btn .k,.sheet .dd-btn .k{display:none}

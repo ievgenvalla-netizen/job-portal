@@ -14,6 +14,7 @@ cards = ''.join(f"""
     <article class="agcard">
       <div style="display:flex;gap:14px;align-items:center"><span class="logo-sq">{a}</span><div><b style="font-size:17px">[Агентство {a}] s.r.o.</b><div class="note">IČO [НОМЕР]</div></div></div>
       <div class="verify" style="padding:10px 12px;font-size:14px">✓ Разрешение MPSV действует</div>
+      <div class="note"><span class="stars">★★★★★</span> [рейтинг] · [N] отзывов</div>
       <div class="note">Регионы: {r}<br>Сферы: {s}</div>
       <a class="btn ghost sm" href="agency-profile.html">{n} вакансий →</a>
     </article>""" for a, r, s, n in AG)
@@ -58,6 +59,13 @@ page('agency-profile.html', '[Агентство A] s.r.o.', """
           <div class="ph" style="aspect-ratio:4/3;display:flex;align-items:center;justify-content:center">[Фото кухни]</div>
         </div>
       </div>
+      <div class="box">
+        <h2>Отзывы <span class="sample">пример оформления</span></h2>
+        <div class="review"><div class="who2"><b style="color:#161814">[Имя], оператор производства</b><span class="stars">★★★★★</span></div><p>[Текст отзыва работника: условия, проживание, выплаты, отношение координатора.]</p></div>
+        <div class="review"><div class="who2"><b style="color:#161814">[Имя], работник склада</b><span class="stars">★★★★☆</span></div><p>[Текст отзыва работника.]</p></div>
+        <div class="review"><div class="who2"><b style="color:#161814">[Имя], упаковщик</b><span class="stars">★★★★★</span></div><p>[Текст отзыва работника.]</p></div>
+        <p class="note" style="margin:6px 0 0">Отзывы проверяются: оставить их могут только работники, которые устроились через сайт.</p>
+      </div>
     </div>
     <div class="narrow">
       <div class="box">
@@ -66,7 +74,8 @@ page('agency-profile.html', '[Агентство A] s.r.o.', """
       </div>
       <div class="box">
         <h2>Отзывы работников</h2>
-        <p class="note" style="margin:0">Отзывы появятся после запуска. Оставить отзыв смогут только те, кто откликался через сайт.</p>
+        <div class="rating"><b>4,6</b><div><div class="stars" aria-label="4,6 из 5">★★★★★</div><div class="note">[N] отзывов · <span class="sample">пример</span></div></div></div>
+        <p class="note" style="margin:10px 0 0">Оставить отзыв может только тот, кто откликался через сайт и работал через это агентство.</p>
       </div>
     </div>
   </div>

@@ -2,7 +2,7 @@ import time
 """Small helper that wraps page content into the shared HTML template."""
 
 HEAD = """<!doctype html>
-<html lang="ru">
+<html lang="uk">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -49,6 +49,6 @@ def page(filename, title, body, modal=False, shell=True):
         html += body
     if modal:
         html += APPLY_MODAL
-    html += '<script src="assets/app.js?v=' + VERSION + '"></script>\n</body>\n</html>\n'
+    html += '<script src="assets/i18n.js?v=' + VERSION + '"></script>\n<script src="assets/app.js?v=' + VERSION + '"></script>\n</body>\n</html>\n'
     with open(filename, 'w', encoding='utf-8') as f:
         f.write(html)

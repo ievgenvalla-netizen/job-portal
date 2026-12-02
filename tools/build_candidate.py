@@ -47,6 +47,7 @@ page('vacancy.html', 'Работник склада, Kladno', f"""
         <h2>Агентство</h2>
         <div class="verify"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Разрешение MPSV действует · проверено сегодня</div>
         <p class="note" style="margin:12px 0">[Агентство B] s.r.o. · IČO [НОМЕР] · č. j. разрешения [НОМЕР]</p>
+        <p class="note" style="margin:0 0 12px"><span class="stars">★★★★★</span> [рейтинг] · [N] отзывов работников</p>
         <a class="btn ghost sm full" href="agency-profile.html">Все вакансии агентства</a>
       </div>
       <div class="box">
