@@ -207,3 +207,4 @@ td{padding:14px 12px;border-top:1px solid #EEEDE7}
 .seg label:has(input:checked){background:#fff;color:var(--ink);box-shadow:0 1px 3px rgba(0,0,0,.1)}
 .code{display:flex;gap:8px;justify-content:center}.code input{width:48px;height:56px;text-align:center;font:700 22px Onest,sans-serif;border:1px solid var(--line);border-radius:12px}
 [hidden]{display:none!important}
+.open-btn,.lock i{white-space:nowrap}
