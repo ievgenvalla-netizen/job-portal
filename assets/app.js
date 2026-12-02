@@ -91,6 +91,9 @@ document.addEventListener('click', function (e) {
     return;
   }
 
+  var gt = e.target.closest('[data-goto]');
+  if (gt) { e.preventDefault(); goStep(gt.closest('[data-steps]'), +gt.getAttribute('data-goto')); return; }
+
   var chip = e.target.closest('.toggle-chip');
   if (chip) { chip.classList.toggle('on'); }
 });
