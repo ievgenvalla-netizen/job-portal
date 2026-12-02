@@ -1,3 +1,4 @@
+import time
 """Small helper that wraps page content into the shared HTML template."""
 
 HEAD = """<!doctype html>
@@ -10,11 +11,13 @@ HEAD = """<!doctype html>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&family=Unbounded:wght@600;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/styles.css">
+<link rel="stylesheet" href="assets/styles.css?v=__V__">
 </head>
 <body>
 <div class="demo-note">Демо-версия · все данные — примеры</div>
 """
+
+VERSION = str(int(time.time()))
 
 APPLY_MODAL = """
 <div class="modal" id="apply">
@@ -37,7 +40,7 @@ APPLY_MODAL = """
 
 
 def page(filename, title, body, modal=False, shell=True):
-    html = HEAD.format(title=title)
+    html = HEAD.format(title=title).replace('__V__', VERSION)
     if shell:
         html += '<div class="wrap">\n<header class="top" data-header></header>\n'
         html += body
@@ -46,6 +49,6 @@ def page(filename, title, body, modal=False, shell=True):
         html += body
     if modal:
         html += APPLY_MODAL
-    html += '<script src="assets/app.js"></script>\n</body>\n</html>\n'
+    html += '<script src="assets/app.js?v=' + VERSION + '"></script>\n</body>\n</html>\n'
     with open(filename, 'w', encoding='utf-8') as f:
         f.write(html)
