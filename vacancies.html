@@ -13,16 +13,7 @@
 <body>
 <div class="demo-note">Демо-версия · вакансии и агентства — примеры</div>
 <div class="wrap">
-  <header class="top">
-    <a class="logo" href="index.html">[НАЗВАНИЕ]<span>.</span></a>
-    <div class="top-right">
-      <button class="lang" type="button">RU</button>
-      <button class="burger" type="button" aria-label="Меню"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10"/></svg></button>
-      <nav class="menu">
-        <a href="vacancies.html">Вакансии</a><a href="#">Проверенные агентства</a><a href="#">Войти</a><hr><small>Для агентств</small><a href="agency.html">Разместить вакансию</a><a href="agency.html#plans">Тарифы и условия</a>
-      </nav>
-    </div>
-  </header>
+  <header class="top" data-header></header>
 
   <form class="bar" action="vacancies.html">
     <label class="field"><span>Регион</span><select><option>Středočeský kraj</option><option>Вся Чехия</option><option>Praha</option><option>Plzeňský kraj</option></select><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#5B5D56" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></label>
@@ -39,8 +30,8 @@
   <div class="grid">
     <article class="card top">
       <div class="meta"><span class="tag top">ТОП</span><span>Реклама</span></div>
-      <div class="agency">[Агентство A] s.r.o. <span class="ok">✓ разрешение MPSV</span></div>
-      <h3>Оператор производства</h3>
+      <div class="agency"><a href="agency-profile.html">[Агентство A] s.r.o.</a> <span class="ok">✓ разрешение MPSV</span></div>
+      <h3><a href="vacancy.html">Оператор производства</a></h3>
       <div class="place">Mladá Boleslav · автомобильное производство</div>
       <div class="pay"><b>38 000 Kč</b> <span>нетто / мес</span></div>
       <div class="facts"><span>Проживание 3 500 Kč</span><span>Развозка</span><span>2 × 12 ч</span><span>HPP</span></div>
@@ -49,7 +40,7 @@
     <article class="card">
       <div class="meta"><span class="tag urgent">СРОЧНО</span><span></span></div>
       <div class="agency">[Агентство B] s.r.o. <span class="ok">✓ разрешение MPSV</span></div>
-      <h3>Работник склада</h3>
+      <h3><a href="vacancy.html">Работник склада</a></h3>
       <div class="place">Kladno · логистический центр</div>
       <div class="pay"><b>32 000 Kč</b> <span>нетто / мес</span></div>
       <div class="facts"><span>Проживание 4 000 Kč</span><span>Без знания чешского</span><span>3 смены</span><span>DPP</span></div>
@@ -57,15 +48,15 @@
     </article>
     <article class="card">
       <div class="agency">[Агентство C] s.r.o. <span class="ok">✓ разрешение MPSV</span></div>
-      <h3>Сварщик MIG/MAG</h3>
+      <h3><a href="vacancy.html">Сварщик MIG/MAG</a></h3>
       <div class="place">Rakovník · металлообработка</div>
       <div class="pay"><b>41 000 Kč</b> <span>нетто / мес</span></div>
       <div class="facts"><span>Проживание бесплатно</span><span>Опыт от 1 года</span><span>2 смены</span><span>HPP</span></div>
       <a class="btn" href="#" data-apply="Сварщик MIG/MAG · Rakovník">Откликнуться</a>
     </article>
     <article class="card">
-      <div class="agency">[Агентство A] s.r.o. <span class="ok">✓ разрешение MPSV</span></div>
-      <h3>Упаковщик</h3>
+      <div class="agency"><a href="agency-profile.html">[Агентство A] s.r.o.</a> <span class="ok">✓ разрешение MPSV</span></div>
+      <h3><a href="vacancy.html">Упаковщик</a></h3>
       <div class="place">Kolín · пищевое производство</div>
       <div class="pay"><b>29 000 Kč</b> <span>нетто / мес</span></div>
       <div class="facts"><span>Проживание 3 000 Kč</span><span>Для семейных пар</span><span>8 ч</span><span>HPP</span></div>
@@ -73,7 +64,7 @@
     </article>
     <article class="card">
       <div class="agency">[Агентство D] s.r.o. <span class="ok">✓ разрешение MPSV</span></div>
-      <h3>Водитель погрузчика</h3>
+      <h3><a href="vacancy.html">Водитель погрузчика</a></h3>
       <div class="place">Kladno · склад</div>
       <div class="pay"><b>35 000 Kč</b> <span>нетто / мес</span></div>
       <div class="facts"><span>Проживание 3 500 Kč</span><span>Удостоверение VZV</span><span>2 × 12 ч</span><span>HPP</span></div>
@@ -81,7 +72,7 @@
     </article>
     <article class="card">
       <div class="agency">[Агентство B] s.r.o. <span class="ok">✓ разрешение MPSV</span></div>
-      <h3>Комплектовщик</h3>
+      <h3><a href="vacancy.html">Комплектовщик</a></h3>
       <div class="place">Beroun · дистрибуционный центр</div>
       <div class="pay"><b>31 000 Kč</b> <span>нетто / мес</span></div>
       <div class="facts"><span>Без проживания</span><span>Без знания чешского</span><span>Дневные смены</span><span>DPČ</span></div>
@@ -89,11 +80,12 @@
     </article>
   </div>
 </div>
+<footer class="foot" data-footer></footer>
 
 <div class="modal" id="apply">
   <div class="sheet">
     <button class="x" type="button" aria-label="Закрыть">Закрыть ✕</button>
-    <form style="display:flex;flex-direction:column;gap:14px">
+    <form data-demo style="display:flex;flex-direction:column;gap:14px">
       <h2>Отклик</h2>
       <div style="color:#4F514A" data-job></div>
       <label>Имя и фамилия<input type="text" required></label>

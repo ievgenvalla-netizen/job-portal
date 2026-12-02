@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Работник склада, Kladno — [НАЗВАНИЕ]</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&family=Unbounded:wght@600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<div class="demo-note">Демо-версия · все данные — примеры</div>
+<div class="wrap">
+<header class="top" data-header></header>
+
+<div class="inner">
+  <div class="crumbs"><a href="index.html">Главная</a> / <a href="vacancies.html">Вакансии</a> / Работник склада</div>
+  <div class="cols">
+    <div class="wide">
+      <div class="box">
+        <div class="meta" style="display:flex;gap:8px;margin-bottom:12px"><span class="tag urgent">СРОЧНО</span></div>
+        <h1 class="h1">Работник склада</h1>
+        <div class="agency" style="margin-bottom:16px"><a href="agency-profile.html">[Агентство B] s.r.o.</a> <span class="ok">✓ разрешение MPSV</span></div>
+        <div class="pay" style="margin-bottom:18px"><b>32 000 Kč</b> <span>нетто / мес · 175 Kč/ч брутто</span></div>
+        <div class="facts" style="margin-bottom:20px"><span>Kladno</span><span>Проживание 4 000 Kč</span><span>Без знания чешского</span><span>3 смены</span><span>DPP</span></div>
+        <a class="btn" href="#" data-apply="Работник склада · Kladno">Откликнуться</a>
+      </div>
+      <div class="box">
+        <h2>Что делать</h2>
+        <ul class="list"><li>Комплектация заказов по сканеру</li><li>Приём и отгрузка товара</li><li>Работа с ручной тележкой; погрузчик — по желанию, с удостоверением VZV</li></ul>
+      </div>
+      <div class="box">
+        <h2>Требования</h2>
+        <ul class="list"><li>Документы для работы в ЧР: временная защита, zaměstnanecká karta или гражданство ЕС</li><li>Опыт не обязателен — обучение на месте</li><li>Возраст 18+</li></ul>
+      </div>
+      <div class="box">
+        <h2>Мы предлагаем</h2>
+        <ul class="list"><li>Проживание рядом с работой, 2–3 человека в комнате</li><li>Развозка на смену</li><li>Аванс (záloha) после первой недели</li><li>Помощь с документами</li></ul>
+      </div>
+    </div>
+    <div class="narrow">
+      <div class="box">
+        <h2>Условия</h2>
+        <dl class="dl">
+          <dt>Зарплата нетто</dt><dd>32 000 Kč / мес</dd>
+          <dt>Ставка брутто</dt><dd>175 Kč / ч</dd>
+          <dt>Проживание</dt><dd>4 000 Kč / мес</dd>
+          <dt>График</dt><dd>3 смены, 8 ч</dd>
+          <dt>Договор</dt><dd>DPP</dd>
+          <dt>Чешский язык</dt><dd>не нужен</dd>
+          <dt>Начало</dt><dd>сразу</dd>
+        </dl>
+      </div>
+      <div class="box">
+        <h2>Агентство</h2>
+        <div class="verify"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Разрешение MPSV действует · проверено сегодня</div>
+        <p class="note" style="margin:12px 0">[Агентство B] s.r.o. · IČO [НОМЕР] · č. j. разрешения [НОМЕР]</p>
+        <a class="btn ghost sm full" href="agency-profile.html">Все вакансии агентства</a>
+      </div>
+      <div class="box">
+        <h2>Не нашли подходящее?</h2>
+        <p class="note" style="margin:0 0 12px">Подпишитесь — новые вакансии в Kladno придут в Telegram, WhatsApp или на e-mail.</p>
+        <a class="btn dark sm full" href="login.html">Подписаться</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+</div>
+<footer class="foot" data-footer></footer>
+
+<div class="modal" id="apply">
+  <div class="sheet">
+    <button class="x" type="button" aria-label="Закрыть">Закрыть ✕</button>
+    <form data-demo style="display:flex;flex-direction:column;gap:14px">
+      <h2>Отклик</h2>
+      <div style="color:#4F514A" data-job></div>
+      <label>Имя и фамилия<input type="text" required></label>
+      <label>Телефон<input type="tel" placeholder="+420 / +380" required></label>
+      <label>Документы<select><option>Временная защита</option><option>Zaměstnanecká karta</option><option>Гражданин ЕС</option><option>Другое</option></select></label>
+      <label>Уведомления о новых вакансиях<select><option>Telegram</option><option>WhatsApp</option><option>E-mail</option><option>Не нужно</option></select></label>
+      <label class="consent"><input type="checkbox" required>Согласен(на) на передачу моих контактов этому агентству по трудоустройству для связи по вакансии.</label>
+      <button class="btn" type="submit">Отправить</button>
+    </form>
+    <div class="done"><h2>Заявка отправлена</h2><p style="color:#4F514A">Агентство свяжется с вами. Это демо — данные никуда не отправлены.</p></div>
+  </div>
+</div>
+<script src="assets/app.js"></script>
+</body>
+</html>

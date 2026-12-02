@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Регистрация агентства — [НАЗВАНИЕ]</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&family=Unbounded:wght@600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<div class="demo-note">Демо-версия · все данные — примеры</div>
+<div class="wrap">
+<header class="top" data-header></header>
+
+<div class="inner" data-steps style="max-width:760px;margin:0 auto">
+  <h1 class="h1">Регистрация агентства по трудоустройству</h1>
+  <p class="lead">Размещать вакансии могут только агентства с действующим разрешением MPSV. Проверка проходит автоматически по государственному реестру.</p>
+  <ol class="stepper"><li>Фирма</li><li>Разрешение MPSV</li><li>Контакты</li><li>Тариф</li></ol>
+
+  <section class="box" data-step>
+    <h2>Данные фирмы</h2>
+    <div class="form">
+      <label>IČO<input type="text" placeholder="12345678" required><span class="hint">Подтянем название и адрес из ARES</span></label>
+      <label>DIČ<input type="text" placeholder="CZ12345678"></label>
+      <label class="span">Название фирмы<input type="text" value="[Агентство] s.r.o."></label>
+      <label class="span">Юридический адрес<input type="text" value="[адрес из ARES]"></label>
+      <label>Ответственное лицо<input type="text" required></label>
+      <label>Должность<input type="text" placeholder="jednatel"></label>
+    </div>
+    <div class="actions"><span></span><a class="btn" href="#" data-next>Далее</a></div>
+  </section>
+
+  <section class="box" data-step hidden>
+    <h2>Разрешение MPSV</h2>
+    <div class="form">
+      <label>Номер решения (č. j.)<input type="text" placeholder="MPSV-2024/12345-421/1" required></label>
+      <label>Действует до<input type="text" placeholder="дд.мм.гггг"></label>
+      <div class="span lab">Формы посредничества по § 14
+        <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:4px"><button type="button" class="toggle-chip on">a) поиск работы и работников</button><button type="button" class="toggle-chip">b) консультации</button><button type="button" class="toggle-chip on">c) временное направление</button></div>
+      </div>
+    </div>
+    <div class="verify" style="margin-top:16px"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Найдено в реестре MPSV: [Агентство] s.r.o., разрешение действует</div>
+    <p class="note">В рабочей версии проверка идёт по публичному реестру MPSV и повторяется каждый день. Если разрешение перестанет действовать, вакансии агентства автоматически скрываются.</p>
+    <div class="actions"><a class="btn ghost" href="#" data-prev>Назад</a><a class="btn" href="#" data-next>Далее</a></div>
+  </section>
+
+  <section class="box" data-step hidden>
+    <h2>Контакты для кандидатов и для нас</h2>
+    <div class="form">
+      <label>E-mail для входа<input type="email" required></label>
+      <label>Телефон<input type="tel" required></label>
+      <label>Куда присылать отклики<select><option>E-mail</option><option>Telegram</option><option>WhatsApp</option></select></label>
+      <label>Языки общения с кандидатами<input type="text" value="UA, RU, CZ"></label>
+      <label class="check span"><input type="checkbox" required>Принимаю <a href="terms.html">условия для агентств</a> и договор об обработке персональных данных.</label>
+    </div>
+    <div class="actions"><a class="btn ghost" href="#" data-prev>Назад</a><a class="btn" href="#" data-next>Далее</a></div>
+  </section>
+
+  <section class="box" data-step hidden>
+    <h2>Выберите тариф</h2>
+    <div class="price-grid">
+      <label class="planc" style="cursor:pointer"><span style="display:flex;gap:10px;align-items:center"><input type="radio" name="plan" checked> <b style="font-size:20px">Start</b></span><div><b>5 000 Kč</b> <span class="note">/ мес</span></div><span class="note">Вакансии + контакты по 100 Kč</span></label>
+      <label class="planc cur" style="cursor:pointer"><span style="display:flex;gap:10px;align-items:center"><input type="radio" name="plan"> <b style="font-size:20px">Pro</b></span><div><b>[ЦЕНА]</b> <span class="note">/ мес</span></div><span class="note">+ бесплатные контакты и 3 ТОП-места</span></label>
+      <label class="planc biz" style="cursor:pointer"><span style="display:flex;gap:10px;align-items:center"><input type="radio" name="plan"> <b style="font-size:20px">Business</b></span><div><b>[ЦЕНА]</b> <span class="note">/ мес</span></div><span class="note">+ база кандидатов и рассылки</span></label>
+    </div>
+    <p class="note">Оплата картой (Stripe) или по счёту (faktura). Цены без DPH.</p>
+    <div class="actions"><a class="btn ghost" href="#" data-prev>Назад</a><a class="btn" href="#" data-next>Оплатить и начать</a></div>
+  </section>
+
+  <section class="box" data-step hidden style="text-align:center">
+    <div class="verify" style="justify-content:center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Агентство зарегистрировано и проверено</div>
+    <h2 style="margin-top:18px">Можно размещать вакансии</h2>
+    <div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap"><a class="btn" href="vacancy-new.html">Создать первую вакансию</a><a class="btn ghost" href="agency.html">В кабинет</a></div>
+  </section>
+</div>
+
+</div>
+<footer class="foot" data-footer></footer>
+<script src="assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Мой кабинет — [НАЗВАНИЕ]</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&family=Unbounded:wght@600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<div class="demo-note">Демо-версия · все данные — примеры</div>
+<div class="wrap">
+<header class="top" data-header></header>
+
+<div class="inner">
+  <h1 class="h1">Добрый день, Петро</h1>
+  <p class="lead">Здесь ваши отклики и подписки на новые вакансии.</p>
+  <div class="tabs"><a href="#" data-tab="replies">Мои отклики</a><a href="#" data-tab="subs">Уведомления</a><a href="#" data-tab="profile">Анкета</a></div>
+
+  <section class="box" data-pane="replies">
+    <div class="row-item"><div><b><a href="vacancy.html">Работник склада · Kladno</a></b><div class="note">[Агентство B] s.r.o. · отклик 01.12.2026</div></div><span class="status ok">Агентство связалось</span></div>
+    <div class="row-item"><div><b><a href="vacancy.html">Оператор производства · Mladá Boleslav</a></b><div class="note">[Агентство A] s.r.o. · отклик 30.11.2026</div></div><span class="status seen">Просмотрен</span></div>
+    <div class="row-item"><div><b><a href="vacancy.html">Водитель погрузчика · Kladno</a></b><div class="note">[Агентство D] s.r.o. · отклик 29.11.2026</div></div><span class="status new">Отправлен</span></div>
+  </section>
+
+  <section class="box" data-pane="subs" hidden>
+    <h2>Подписки на новые вакансии</h2>
+    <div class="row-item"><div><b>Středočeský kraj · Работник склада</b><div class="note">от 30 000 Kč нетто · с проживанием</div></div><div style="display:flex;gap:6px;flex-wrap:wrap"><span class="status ok">Telegram</span><span class="status ok">E-mail</span></div></div>
+    <div class="row-item"><div><b>Praha · Любая должность</b><div class="note">без знания чешского</div></div><div style="display:flex;gap:6px"><span class="status ok">WhatsApp</span></div></div>
+    <form class="form" data-demo style="margin-top:18px">
+      <label>Регион<select><option>Plzeňský kraj</option><option>Praha</option><option>Jihomoravský kraj</option></select></label>
+      <label>Должность<select><option>Любая</option><option>Работник склада</option><option>Сварщик</option></select></label>
+      <button class="btn span" type="submit">Добавить подписку</button>
+    </form>
+    <div class="done note">Подписка добавлена (демо).</div>
+  </section>
+
+  <section class="box" data-pane="profile" hidden>
+    <form class="form" data-demo>
+      <label>Имя и фамилия<input type="text" value="Петро П."></label>
+      <label>Телефон<input type="tel" value="+420 [номер]"></label>
+      <label>Документы<select><option>Временная защита</option><option>Zaměstnanecká karta</option></select></label>
+      <label>Где сейчас<input type="text" value="Praha"></label>
+      <label>Опыт<input type="text" value="Склад, 2 года"></label>
+      <label>Готов выйти<select><option>С понедельника</option><option>Сразу</option><option>Через 2 недели</option></select></label>
+      <label class="check span"><input type="checkbox" checked>Показывать анкету проверенным агентствам в базе кандидатов</label>
+      <button class="btn span" type="submit">Сохранить</button>
+    </form>
+    <div class="done note">Сохранено (демо).</div>
+    <p class="note" style="margin-top:14px"><a href="#">Скачать мои данные</a> · <a href="#">Удалить аккаунт</a></p>
+  </section>
+</div>
+
+</div>
+<footer class="foot" data-footer></footer>
+<script src="assets/app.js"></script>
+</body>
+</html>

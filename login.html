@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Вход и регистрация — [НАЗВАНИЕ]</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&family=Unbounded:wght@600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<div class="demo-note">Демо-версия · все данные — примеры</div>
+<div class="wrap">
+<header class="top" data-header></header>
+
+<div class="inner" style="max-width:520px;margin:0 auto">
+  <h1 class="h1" style="text-align:center">Вход для соискателей</h1>
+  <p class="lead" style="text-align:center;margin-left:auto;margin-right:auto">Кабинет нужен, чтобы видеть свои отклики и получать новые вакансии. Искать можно и без регистрации.</p>
+  <div class="tabs" style="justify-content:center"><a href="#" data-tab="in">Вход</a><a href="#" data-tab="up">Регистрация</a></div>
+  <section class="box" data-pane="in">
+    <form class="form" data-demo data-go="candidate.html">
+      <label class="span">Телефон или e-mail<input type="text" required></label>
+      <p class="note span" style="margin:0">Отправим одноразовый код — пароль не нужен.</p>
+      <button class="btn span" type="submit">Получить код</button>
+    </form>
+  </section>
+  <section class="box" data-pane="up" hidden>
+    <form class="form" data-demo data-go="candidate.html">
+      <label class="span">Имя и фамилия<input type="text" required></label>
+      <label>Телефон<input type="tel" required></label>
+      <label>E-mail<input type="email"></label>
+      <label class="span">Документы для работы в ЧР<select><option>Временная защита</option><option>Zaměstnanecká karta</option><option>Гражданин ЕС</option><option>Другое</option></select></label>
+      <div class="span lab">Куда присылать новые вакансии
+        <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:4px"><button type="button" class="toggle-chip on">Telegram</button><button type="button" class="toggle-chip">WhatsApp</button><button type="button" class="toggle-chip on">E-mail</button></div>
+      </div>
+      <label class="check span"><input type="checkbox" required>Согласен(на) с <a href="terms.html">условиями использования</a> и <a href="privacy.html">обработкой персональных данных</a>.</label>
+      <label class="check span"><input type="checkbox">Разрешаю проверенным агентствам видеть мою анкету в базе кандидатов (можно отключить в любой момент).</label>
+      <button class="btn span" type="submit">Создать кабинет</button>
+    </form>
+  </section>
+  <p class="note" style="text-align:center;margin-top:16px">Вы агентство? <a href="agency-register.html">Регистрация агентства</a></p>
+</div>
+
+</div>
+<footer class="foot" data-footer></footer>
+<script src="assets/app.js"></script>
+</body>
+</html>

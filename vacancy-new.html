@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Новая вакансия — [НАЗВАНИЕ]</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&family=Unbounded:wght@600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<div class="demo-note">Демо-версия · все данные — примеры</div>
+<div class="wrap">
+<header class="top" data-header></header>
+
+<div class="inner" style="max-width:860px;margin:0 auto">
+  <div class="crumbs"><a href="agency.html">Кабинет агентства</a> / Новая вакансия</div>
+  <h1 class="h1">Новая вакансия</h1>
+  <p class="lead">Все поля со звёздочкой обязательны — так кандидаты сравнивают вакансии честно, а вы получаете меньше лишних звонков.</p>
+  <form class="form box" data-demo data-go="agency.html#vacancies">
+    <label class="span">Должность *<input type="text" placeholder="Например: Работник склада" required></label>
+    <label>Регион *<select required><option>Středočeský kraj</option><option>Praha</option><option>Plzeňský kraj</option></select></label>
+    <label>Город *<input type="text" placeholder="Kladno" required></label>
+    <label>Зарплата нетто, Kč / мес *<input type="number" placeholder="32000" required><span class="hint">Показывается на карточке крупно</span></label>
+    <label>Ставка брутто, Kč / ч<input type="number" placeholder="175"></label>
+    <label>Проживание *<select><option>Платное — укажу цену</option><option>Бесплатное</option><option>Не предоставляется</option></select></label>
+    <label>Цена проживания, Kč / мес<input type="number" placeholder="4000"></label>
+    <label>График *<input type="text" placeholder="3 смены по 8 ч" required></label>
+    <label>Тип договора *<select><option>HPP</option><option>DPP</option><option>DPČ</option></select></label>
+    <label>Чешский язык<select><option>Не нужен</option><option>Базовый</option><option>Хороший</option></select></label>
+    <label>Начало работы<select><option>Сразу</option><option>С даты</option></select></label>
+    <div class="span lab">Подходит для
+      <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:4px"><button type="button" class="toggle-chip">Семейных пар</button><button type="button" class="toggle-chip on">Без опыта</button><button type="button" class="toggle-chip">С удостоверением VZV</button></div>
+      <span class="hint">Запрещены требования по полу, возрасту, национальности — закон о занятости (запрет дискриминации).</span>
+    </div>
+    <label class="span">Обязанности *<textarea required></textarea></label>
+    <label class="span">Что предлагаете<textarea placeholder="Развозка, аванс, помощь с документами…"></textarea></label>
+    <div class="span lab">Продвижение
+      <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:4px"><button type="button" class="toggle-chip">ТОП на 7 дней</button><button type="button" class="toggle-chip">Срочно</button><button type="button" class="toggle-chip">Рассылка подписчикам региона</button></div>
+    </div>
+    <div class="span actions"><a class="btn ghost" href="agency.html">Отмена</a><button class="btn" type="submit">Опубликовать</button></div>
+  </form>
+</div>
+
+</div>
+<footer class="foot" data-footer></footer>
+<script src="assets/app.js"></script>
+</body>
+</html>

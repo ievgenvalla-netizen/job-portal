@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>[Агентство A] s.r.o. — [НАЗВАНИЕ]</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&family=Unbounded:wght@600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<div class="demo-note">Демо-версия · все данные — примеры</div>
+<div class="wrap">
+<header class="top" data-header></header>
+
+<div class="inner">
+  <div class="crumbs"><a href="index.html">Главная</a> / <a href="agencies.html">Агентства</a> / [Агентство A] s.r.o.</div>
+  <div class="box" style="display:flex;flex-wrap:wrap;gap:20px;align-items:center;margin-bottom:16px">
+    <span class="logo-sq" style="width:84px;height:84px;font-size:30px;border-radius:22px;background:#F4F3EF;display:flex;align-items:center;justify-content:center;font-family:Unbounded">A</span>
+    <div style="flex:1 1 300px">
+      <h1 class="h1" style="margin-bottom:6px">[Агентство A] s.r.o.</h1>
+      <div class="note">IČO [НОМЕР] · č. j. разрешения MPSV [НОМЕР] · на сайте с 2026</div>
+    </div>
+    <div class="verify">✓ Разрешение MPSV действует · проверено сегодня</div>
+  </div>
+  <div class="cols">
+    <div class="wide">
+      <div class="box">
+        <h2>О нас</h2>
+        <p style="margin:0;line-height:1.6;color:#3A3A34">[Описание агентства: с какими предприятиями работает, в каких регионах, какие условия даёт работникам. Текст заполняет само агентство.]</p>
+      </div>
+      <div class="box">
+        <h2>Вакансии агентства</h2>
+        <div class="row-item"><div><b><a href="vacancy.html">Оператор производства</a></b><div class="note">Mladá Boleslav · 38 000 Kč нетто</div></div><a class="btn sm" href="#" data-apply="Оператор производства · Mladá Boleslav">Откликнуться</a></div>
+        <div class="row-item"><div><b><a href="vacancy.html">Упаковщик</a></b><div class="note">Kolín · 29 000 Kč нетто</div></div><a class="btn sm" href="#" data-apply="Упаковщик · Kolín">Откликнуться</a></div>
+        <div class="row-item"><div><b><a href="vacancy.html">Работник склада</a></b><div class="note">Praha-východ · 31 000 Kč нетто</div></div><a class="btn sm" href="#" data-apply="Работник склада · Praha-východ">Откликнуться</a></div>
+      </div>
+      <div class="box">
+        <h2>Проживание</h2>
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px">
+          <div class="ph" style="aspect-ratio:4/3;display:flex;align-items:center;justify-content:center">[Фото общежития]</div>
+          <div class="ph" style="aspect-ratio:4/3;display:flex;align-items:center;justify-content:center">[Фото комнаты]</div>
+          <div class="ph" style="aspect-ratio:4/3;display:flex;align-items:center;justify-content:center">[Фото кухни]</div>
+        </div>
+      </div>
+    </div>
+    <div class="narrow">
+      <div class="box">
+        <h2>Коротко</h2>
+        <dl class="dl"><dt>Регионы</dt><dd>Středočeský, Praha</dd><dt>Сферы</dt><dd>Производство, склад</dd><dt>Языки</dt><dd>UA · RU · CZ</dd><dt>Активных вакансий</dt><dd>14</dd></dl>
+      </div>
+      <div class="box">
+        <h2>Отзывы работников</h2>
+        <p class="note" style="margin:0">Отзывы появятся после запуска. Оставить отзыв смогут только те, кто откликался через сайт.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+</div>
+<footer class="foot" data-footer></footer>
+
+<div class="modal" id="apply">
+  <div class="sheet">
+    <button class="x" type="button" aria-label="Закрыть">Закрыть ✕</button>
+    <form data-demo style="display:flex;flex-direction:column;gap:14px">
+      <h2>Отклик</h2>
+      <div style="color:#4F514A" data-job></div>
+      <label>Имя и фамилия<input type="text" required></label>
+      <label>Телефон<input type="tel" placeholder="+420 / +380" required></label>
+      <label>Документы<select><option>Временная защита</option><option>Zaměstnanecká karta</option><option>Гражданин ЕС</option><option>Другое</option></select></label>
+      <label>Уведомления о новых вакансиях<select><option>Telegram</option><option>WhatsApp</option><option>E-mail</option><option>Не нужно</option></select></label>
+      <label class="consent"><input type="checkbox" required>Согласен(на) на передачу моих контактов этому агентству по трудоустройству для связи по вакансии.</label>
+      <button class="btn" type="submit">Отправить</button>
+    </form>
+    <div class="done"><h2>Заявка отправлена</h2><p style="color:#4F514A">Агентство свяжется с вами. Это демо — данные никуда не отправлены.</p></div>
+  </div>
+</div>
+<script src="assets/app.js"></script>
+</body>
+</html>
